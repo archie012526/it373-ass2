@@ -1,0 +1,5 @@
+[ ] Python version checked (python --version)
+[ ] Virtual environment created and activated (venv/Scripts/activate)
+[ ] Django installed and version checked (python -m django --version)
+[ ] Django runserver tested and working (python manage.py runserver)
+[ ] Git remote repository set (git remote -v)
